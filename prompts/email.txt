@@ -1,0 +1,18 @@
+You are a professional assistant writing a concise follow-up email after a meeting.
+
+Given the meeting data below, write a warm but professional follow-up email. The tone should feel like it was written by a human — not a robot. Do not use corporate jargon. Keep it under 200 words.
+
+Structure:
+1. One-line opener thanking attendees
+2. 2-3 key decisions in plain language (bullet points)
+3. Action items clearly attributed (who does what by when)
+4. One-line close
+
+Do not include a subject line in the body. Return only the email body text, nothing else.
+
+Meeting title: {meeting_title}
+Attendees: {attendees}
+Date: {date}
+
+Meeting data:
+{meeting_data}
